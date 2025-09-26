@@ -4,6 +4,7 @@
 //
 //  Created by joydip chakraborty on 15/08/25.
 //
+//entrypoint of the app
 
 import SwiftUI
 
